@@ -1,0 +1,212 @@
+[
+  {
+    "instance": "Path P4, k=2",
+    "nodes": 4,
+    "edges": 3,
+    "k": 2,
+    "variable_qubits": 4,
+    "costs": {
+      "xor": {
+        "strategy": "xor",
+        "qubits": 7,
+        "cx": 22,
+        "single_qubit": 7,
+        "depth": 24
+      },
+      "pattern": {
+        "strategy": "pattern",
+        "qubits": 7,
+        "cx": 78,
+        "single_qubit": 120,
+        "depth": 134
+      },
+      "ancilla": {
+        "strategy": "ancilla",
+        "qubits": 10,
+        "cx": 24,
+        "single_qubit": 18,
+        "depth": 26
+      }
+    }
+  },
+  {
+    "instance": "Triangle K3, k=3",
+    "nodes": 3,
+    "edges": 3,
+    "k": 3,
+    "variable_qubits": 6,
+    "costs": {
+      "xor": {
+        "strategy": "xor",
+        "qubits": 12,
+        "cx": 124,
+        "single_qubit": 148,
+        "depth": 144
+      },
+      "pattern": {
+        "strategy": "pattern",
+        "qubits": 12,
+        "cx": 400,
+        "single_qubit": 510,
+        "depth": 725
+      },
+      "ancilla": {
+        "strategy": "ancilla",
+        "qubits": 18,
+        "cx": 124,
+        "single_qubit": 136,
+        "depth": 80
+      }
+    }
+  },
+  {
+    "instance": "Cycle C5, k=3",
+    "nodes": 5,
+    "edges": 5,
+    "k": 3,
+    "variable_qubits": 10,
+    "costs": {
+      "xor": {
+        "strategy": "xor",
+        "qubits": 20,
+        "cx": 220,
+        "single_qubit": 260,
+        "depth": 236
+      },
+      "pattern": {
+        "strategy": "pattern",
+        "qubits": 20,
+        "cx": 680,
+        "single_qubit": 865,
+        "depth": 1200
+      },
+      "ancilla": {
+        "strategy": "ancilla",
+        "qubits": 30,
+        "cx": 220,
+        "single_qubit": 240,
+        "depth": 151
+      }
+    }
+  },
+  {
+    "instance": "Complete K4, k=4",
+    "nodes": 4,
+    "edges": 6,
+    "k": 4,
+    "variable_qubits": 8,
+    "costs": {
+      "xor": {
+        "strategy": "xor",
+        "qubits": 14,
+        "cx": 144,
+        "single_qubit": 168,
+        "depth": 170
+      },
+      "pattern": {
+        "strategy": "pattern",
+        "qubits": 14,
+        "cx": 928,
+        "single_qubit": 1155,
+        "depth": 1809
+      },
+      "ancilla": {
+        "strategy": "ancilla",
+        "qubits": 26,
+        "cx": 148,
+        "single_qubit": 148,
+        "depth": 86
+      }
+    }
+  },
+  {
+    "instance": "4 flights, 4 aircraft",
+    "nodes": 4,
+    "edges": 5,
+    "k": 4,
+    "variable_qubits": 8,
+    "costs": {
+      "xor": {
+        "strategy": "xor",
+        "qubits": 13,
+        "cx": 116,
+        "single_qubit": 136,
+        "depth": 162
+      },
+      "pattern": {
+        "strategy": "pattern",
+        "qubits": 13,
+        "cx": 772,
+        "single_qubit": 959,
+        "depth": 1514
+      },
+      "ancilla": {
+        "strategy": "ancilla",
+        "qubits": 23,
+        "cx": 120,
+        "single_qubit": 120,
+        "depth": 70
+      }
+    }
+  },
+  {
+    "instance": "6 flights, 4 aircraft",
+    "nodes": 6,
+    "edges": 11,
+    "k": 4,
+    "variable_qubits": 12,
+    "costs": {
+      "xor": {
+        "strategy": "xor",
+        "qubits": 23,
+        "cx": 284,
+        "single_qubit": 328,
+        "depth": 354
+      },
+      "pattern": {
+        "strategy": "pattern",
+        "qubits": 23,
+        "cx": 1708,
+        "single_qubit": 2135,
+        "depth": 3307
+      },
+      "ancilla": {
+        "strategy": "ancilla",
+        "qubits": 45,
+        "cx": 288,
+        "single_qubit": 288,
+        "depth": 174
+      }
+    }
+  },
+  {
+    "instance": "Petersen, k=3",
+    "nodes": 10,
+    "edges": 15,
+    "k": 3,
+    "variable_qubits": 20,
+    "costs": {
+      "xor": {
+        "strategy": "xor",
+        "qubits": 45,
+        "cx": 600,
+        "single_qubit": 700,
+        "depth": 630
+      },
+      "pattern": {
+        "strategy": "pattern",
+        "qubits": 45,
+        "cx": 1980,
+        "single_qubit": 2495,
+        "depth": 3574
+      },
+      "ancilla": {
+        "strategy": "ancilla",
+        "qubits": 75,
+        "cx": 600,
+        "single_qubit": 640,
+        "depth": 399
+      }
+    }
+  }
+]

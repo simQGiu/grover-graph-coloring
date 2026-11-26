@@ -1,0 +1,30 @@
+[
+  {
+    "instance": "Complete K4, k=4",
+    "iterations": 2,
+    "seconds": {
+      "xor": 0.2,
+      "pattern": 0.1,
+      "ancilla": 37.85
+    },
+    "valid_fraction": {
+      "xor": 1.0,
+      "pattern": 1.0,
+      "ancilla": 1.0
+    }
+  },
+  {
+    "instance": "4 flights, 4 aircraft",
+    "iterations": 1,
+    "seconds": {
+      "xor": 0.09,
+      "pattern": 0.15,
+      "ancilla": 2.28
+    },
+    "valid_fraction": {
+      "xor": 0.9453125,
+      "pattern": 0.9453125,
+      "ancilla": 0.9453125
+    }
+  }
+]

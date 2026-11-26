@@ -1,0 +1,254 @@
+[
+  {
+    "instance": "Two countries, k=2",
+    "N": 4,
+    "M": 2,
+    "r": 0,
+    "theory": 0.5000000000000001,
+    "exact_oracle": 0.4999999999999998,
+    "course_oracle": 0.4999999999999998
+  },
+  {
+    "instance": "Two countries, k=2",
+    "N": 4,
+    "M": 2,
+    "r": 1,
+    "theory": 0.4999999999999996,
+    "exact_oracle": 0.49999999999999933,
+    "course_oracle": 0.499999999999999
+  },
+  {
+    "instance": "Two countries, k=2",
+    "N": 4,
+    "M": 2,
+    "r": 2,
+    "theory": 0.5000000000000002,
+    "exact_oracle": 0.4999999999999989,
+    "course_oracle": 1.5218015851415779e-31
+  },
+  {
+    "instance": "Two countries, k=2",
+    "N": 4,
+    "M": 2,
+    "r": 3,
+    "theory": 0.4999999999999993,
+    "exact_oracle": 0.49999999999999845,
+    "course_oracle": 0.9999999999999947
+  },
+  {
+    "instance": "Two countries, k=2",
+    "N": 4,
+    "M": 2,
+    "r": 4,
+    "theory": 0.5000000000000006,
+    "exact_oracle": 0.4999999999999979,
+    "course_oracle": 0.49999999999999706
+  },
+  {
+    "instance": "Two countries, k=2",
+    "N": 4,
+    "M": 2,
+    "r": 5,
+    "theory": 0.49999999999999944,
+    "exact_oracle": 0.49999999999999745,
+    "course_oracle": 0.499999999999996
+  },
+  {
+    "instance": "Two countries, k=2",
+    "N": 4,
+    "M": 2,
+    "r": 6,
+    "theory": 0.5000000000000006,
+    "exact_oracle": 0.499999999999997,
+    "course_oracle": 0.49999999999999456
+  },
+  {
+    "instance": "Path of 3, k=2",
+    "N": 8,
+    "M": 2,
+    "r": 0,
+    "theory": 0.25,
+    "exact_oracle": 0.2499999999999999,
+    "course_oracle": 0.2499999999999999
+  },
+  {
+    "instance": "Path of 3, k=2",
+    "N": 8,
+    "M": 2,
+    "r": 1,
+    "theory": 1.0,
+    "exact_oracle": 0.9999999999999979,
+    "course_oracle": 0.6249999999999982
+  },
+  {
+    "instance": "Path of 3, k=2",
+    "N": 8,
+    "M": 2,
+    "r": 2,
+    "theory": 0.24999999999999956,
+    "exact_oracle": 0.2499999999999991,
+    "course_oracle": 0.6249999999999969
+  },
+  {
+    "instance": "Path of 3, k=2",
+    "N": 8,
+    "M": 2,
+    "r": 3,
+    "theory": 0.2500000000000001,
+    "exact_oracle": 0.2499999999999987,
+    "course_oracle": 0.15624999999999872
+  },
+  {
+    "instance": "Path of 3, k=2",
+    "N": 8,
+    "M": 2,
+    "r": 4,
+    "theory": 1.0,
+    "exact_oracle": 0.9999999999999932,
+    "course_oracle": 0.39062499999999556
+  },
+  {
+    "instance": "Path of 3, k=2",
+    "N": 8,
+    "M": 2,
+    "r": 5,
+    "theory": 0.24999999999999967,
+    "exact_oracle": 0.2499999999999979,
+    "course_oracle": 0.9531249999999876
+  },
+  {
+    "instance": "Path of 3, k=2",
+    "N": 8,
+    "M": 2,
+    "r": 6,
+    "theory": 0.2500000000000008,
+    "exact_oracle": 0.24999999999999745,
+    "course_oracle": 0.42578124999999345
+  },
+  {
+    "instance": "Path of 4, k=2",
+    "N": 16,
+    "M": 2,
+    "r": 0,
+    "theory": 0.12500000000000003,
+    "exact_oracle": 0.12499999999999992,
+    "course_oracle": 0.12499999999999992
+  },
+  {
+    "instance": "Path of 4, k=2",
+    "N": 16,
+    "M": 2,
+    "r": 1,
+    "theory": 0.7812500000000001,
+    "exact_oracle": 0.7812499999999977,
+    "course_oracle": 0.453124999999998
+  },
+  {
+    "instance": "Path of 4, k=2",
+    "N": 16,
+    "M": 2,
+    "r": 2,
+    "theory": 0.9453124999999999,
+    "exact_oracle": 0.9453124999999948,
+    "course_oracle": 0.9316406249999923
+  },
+  {
+    "instance": "Path of 4, k=2",
+    "N": 16,
+    "M": 2,
+    "r": 3,
+    "theory": 0.330078125,
+    "exact_oracle": 0.330078124999997,
+    "course_oracle": 0.5539550781249936
+  },
+  {
+    "instance": "Path of 4, k=2",
+    "N": 16,
+    "M": 2,
+    "r": 4,
+    "theory": 0.01220703125000009,
+    "exact_oracle": 0.012207031249999964,
+    "course_oracle": 0.15127563476562256
+  },
+  {
+    "instance": "Path of 4, k=2",
+    "N": 16,
+    "M": 2,
+    "r": 5,
+    "theory": 0.5479736328125003,
+    "exact_oracle": 0.5479736328124931,
+    "course_oracle": 0.17955398559570002
+  },
+  {
+    "instance": "Path of 4, k=2",
+    "N": 16,
+    "M": 2,
+    "r": 6,
+    "theory": 0.9997863769531249,
+    "exact_oracle": 0.9997863769531092,
+    "course_oracle": 0.4458451271057037
+  },
+  {
+    "instance": "2x3 grid, k=2",
+    "N": 64,
+    "M": 2,
+    "r": 0,
+    "theory": 0.03125000000000001,
+    "exact_oracle": 0.031249999999999972,
+    "course_oracle": 0.031249999999999972
+  },
+  {
+    "instance": "2x3 grid, k=2",
+    "N": 64,
+    "M": 2,
+    "r": 1,
+    "theory": 0.2583007812500001,
+    "exact_oracle": 0.2583007812499987,
+    "course_oracle": 0.14477539062499933
+  },
+  {
+    "instance": "2x3 grid, k=2",
+    "N": 64,
+    "M": 2,
+    "r": 2,
+    "theory": 0.6024246215820311,
+    "exact_oracle": 0.6024246215820254,
+    "course_oracle": 0.43988227844237904
+  },
+  {
+    "instance": "2x3 grid, k=2",
+    "N": 64,
+    "M": 2,
+    "r": 3,
+    "theory": 0.8969365358352662,
+    "exact_oracle": 0.8969365358352539,
+    "course_oracle": 0.609098210930816
+  },
+  {
+    "instance": "2x3 grid, k=2",
+    "N": 64,
+    "M": 2,
+    "r": 4,
+    "theory": 0.9991823155432941,
+    "exact_oracle": 0.9991823155432757,
+    "course_oracle": 0.8652041853638214
+  },
+  {
+    "instance": "2x3 grid, k=2",
+    "N": 64,
+    "M": 2,
+    "r": 5,
+    "theory": 0.8596366611600388,
+    "exact_oracle": 0.8596366611600192,
+    "course_oracle": 0.8105298652235269
+  },
+  {
+    "instance": "2x3 grid, k=2",
+    "N": 64,
+    "M": 2,
+    "r": 6,
+    "theory": 0.5458919990273895,
+    "exact_oracle": 0.5458919990273745,
+    "course_oracle": 0.770275379074734
+  }
+]

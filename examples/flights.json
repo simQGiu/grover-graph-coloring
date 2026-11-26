@@ -1,0 +1,12 @@
+{
+  "aircraft": 4,
+  "turnaround": 0.0,
+  "flights": [
+    {"name": "R0", "origin": "BOS", "destination": "DCA", "departure": 9,  "duration": 2},
+    {"name": "R1", "origin": "DCA", "destination": "LAX", "departure": 9,  "duration": 6},
+    {"name": "R2", "origin": "BOS", "destination": "DCA", "departure": 12, "duration": 2},
+    {"name": "R3", "origin": "DCA", "destination": "LAX", "departure": 12, "duration": 6},
+    {"name": "R4", "origin": "BOS", "destination": "DCA", "departure": 15, "duration": 2},
+    {"name": "R5", "origin": "DCA", "destination": "LAX", "departure": 15, "duration": 6}
+  ]
+}

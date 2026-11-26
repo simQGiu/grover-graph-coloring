@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grover-coloring"
+version = "1.0.0"
+description = "Grover's algorithm for graph k-coloring: exact phase oracles, resource analysis and an aircraft-scheduling application."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Giulia Andreasi Bassi" }]
+keywords = ["quantum computing", "grover", "graph coloring", "qiskit", "amplitude amplification"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "qiskit>=1.3",
+  "qiskit-aer>=0.15",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.7", "networkx>=3.0"]
+dev = ["pytest>=7", "ruff>=0.5", "matplotlib>=3.7", "networkx>=3.0"]
+
+[project.scripts]
+grover-coloring = "grover_coloring.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: larger simulations (deselect with -m 'not slow')"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
